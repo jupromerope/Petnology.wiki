@@ -18,5 +18,5 @@ Jorge Eduardo Rondon Ruiz (jerondonr@unal.edu.co
 
 Nicolas Guerrero Arevalo (nguerreroa@unal.edu.co)
 
-Carlos Alberto Perez Rodriguez  (caperezr@unal.edu.co)
+Carlos Alberto Perez Rodriguez  (caaperezro@unal.edu.co)
 ***
