@@ -1,8 +1,16 @@
 # Welcome to the Petnology wiki!
 (Insertar imagen)
 
+
+UNIVERSIDAD NACIONAL DE COLOMBIA
+Facultad de Ingeniería
+Sistemas Embebidos.
 ***
 
-## Una herramienta para todos.
-
+## Integrantes
+Juan Pablo Romero Perez
+Carlos Andres Castillo Castellanos
+Jorge Eduardo Rondon Ruiz
+Nicolas Guerrero Arevalo
+Carlos Perez
 ***
