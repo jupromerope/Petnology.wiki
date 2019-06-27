@@ -3,14 +3,20 @@
 
 
 UNIVERSIDAD NACIONAL DE COLOMBIA
+
 Facultad de Ingeniería
+
 Sistemas Embebidos.
 ***
 
 ## Integrantes
-Juan Pablo Romero Perez
-Carlos Andres Castillo Castellanos
-Jorge Eduardo Rondon Ruiz
-Nicolas Guerrero Arevalo
-Carlos Perez
+Juan Pablo Romero Perez (jupromerope@unal.edu.co)
+
+Carlos Andres Castillo Castellanos (cacastillocas@unal.edu.co)
+
+Jorge Eduardo Rondon Ruiz (jerondonr@unal.edu.co
+
+Nicolas Guerrero Arevalo (nguerreroa@unal.edu.co)
+
+Carlos Alberto Perez Rodriguez  (caperezr@unal.edu.co)
 ***
