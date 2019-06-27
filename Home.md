@@ -1,5 +1,5 @@
 # Welcome to the Petnology wiki!
-![](https://github.com/jupromerope/Petnology/blob/master/Logo embebidos.PNG)
+![](https://github.com/jupromerope/Petnology/blob/master/Logo_embebidos.PNG)
 
 
 UNIVERSIDAD NACIONAL DE COLOMBIA
